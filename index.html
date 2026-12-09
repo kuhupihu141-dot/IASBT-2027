@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IASBT 2027 · IIT Jammu</title>
+<meta name="description" content="National Conference on Interdisciplinary Approaches for Intelligent Sensing and Bioanalytical Technologies, 19–21 February 2027, IIT Jammu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, scientific, calm — matches the official conference brochure.
+   IDEA: the brochure's sensor microarray — a droplet resting on a chip of electrodes.
+   PICTURE: the brochure's microarray artwork, large in the hero beside the dates.
+   COLOUR and TYPE: brochure aubergine field, lilac tint, pink accent; Space Grotesk + IBM Plex Sans.
+   LAYOUT: full-bleed dark hero band, light sections in a single 1180px column, dark footer band. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#110a1f);--ink:light-dark(#1a1030,#efeaf7);--mute:light-dark(#54496b,#b4a9c8);
+--blue:light-dark(#4a2a86,#4a2a86);--blue-d:light-dark(#1b1033,#0b0616);--tint:light-dark(#f4f0fa,#1a1230);
+--line:light-dark(#e0d7ee,#33274d);--coral:#d63f86;--pink:#f4b6d2;--card:light-dark(#ffffff,#170f2a)}
+.hero{background:var(--blue-d)!important}
+.hero h1 span,.kicker{color:var(--pink)}
+.logo{background:#fff;border-radius:8px;padding:4px 8px;display:flex;align-items:center}
+.logo img{height:30px;width:auto;display:block}
+.fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%;border-radius:18px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.av img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.av{overflow:hidden}
+.av.big{width:76px;height:76px;font-size:22px}
+.role{font-size:14px;color:var(--coral);font-weight:600;margin:0 0 10px}
+.awards{background:var(--blue-d);color:#fff;border-radius:14px;padding:20px 22px;margin-top:22px}.awards h3{color:var(--pink);font-size:20px;margin-bottom:10px}.awards ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.awards li{display:flex;gap:10px;align-items:center;font-weight:600}.awards svg{flex:none;color:var(--pink)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:500}
+.sub{font-family:"Space Grotesk";font-size:22px;margin:34px 0 14px}
+.callout{display:inline-block;background:var(--coral);color:#fff;border-radius:8px;padding:6px 12px;font-weight:600;margin-bottom:14px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:inherit}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:14px}
+h3{font-size:19px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.lede{color:var(--mute);max-width:66ch;margin:0 0 28px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--blue-d);color:#fff}
+.nav{display:flex;align-items:center;gap:18px;padding:12px max(5vw,16px);max-width:1280px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Space Grotesk";font-weight:700;font-size:18px;white-space:nowrap}
+.brand small{display:block;font:500 12px "IBM Plex Sans";opacity:.8}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;padding:10px 9px;border-radius:8px;font-size:14.5px;opacity:.9}
+.links a:hover,.links a:focus-visible{background:rgba(255,255,255,.12);opacity:1}
+.cta{background:var(--coral);color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600;white-space:nowrap}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+/* hero */
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kicker{font-weight:500;opacity:.85;margin:0 0 12px}
+.hero h1{font-size:clamp(30px,4.2vw,50px)}
+.hero h1 span{display:block;font-size:.5em;font-weight:500;margin-bottom:10px;opacity:.85}
+.when{display:flex;flex-wrap:wrap;gap:12px 28px;margin:28px 0 22px}
+.when b{display:block;font-family:"Space Grotesk";font-size:clamp(30px,4vw,46px);line-height:1;white-space:nowrap}
+.when div{font-size:15px;opacity:.9}
+.count{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 26px}
+.count div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:10px 14px;min-width:78px;text-align:center}
+.count b{display:block;font-family:"Space Grotesk";font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
+.count small{font-size:13px;opacity:.85}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:9px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.btn.solid{background:#fff;color:var(--blue-d)}
+.fig{position:relative;aspect-ratio:4/4.4}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.trace{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.6s .3s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.trace{animation:none;stroke-dashoffset:0}}
+/* sections */
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.facts{background:var(--tint);border-radius:14px;padding:24px;display:grid;gap:16px;align-content:start}
+.facts dt{font-size:13px;color:var(--mute)}.facts dd{margin:2px 0 0;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{margin:8px 0 0;color:var(--mute);font-size:15.5px}
+.alt{background:var(--tint)}
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;border-top:6px solid var(--blue)}
+.day .d{font-family:"Space Grotesk";font-size:44px;font-weight:700;line-height:1;color:var(--blue)}
+:root[data-theme=dark] .day .d{color:#8fa8ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .day .d{color:#8fa8ff}}
+.day ul{padding-left:18px;margin:12px 0 0}
+.tba{display:flex;gap:14px;align-items:center;border:1.5px dashed var(--line);border-radius:14px;padding:22px;color:var(--mute)}
+.tba svg{flex:none}
+table{width:100%;border-collapse:collapse}
+td,th{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:14px;color:var(--mute);font-weight:500}
+td.r{text-align:right;white-space:nowrap}
+.person{display:flex;gap:14px;align-items:center}
+.av{flex:none;width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-family:"Space Grotesk";font-weight:700}
+.venue{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:20px;align-items:stretch}
+.map{position:relative;min-height:380px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--tint)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+address{font-style:normal;font-size:17px;line-height:1.7}
+.mail{font-weight:600;color:var(--blue);word-break:break-all}
+:root[data-theme=dark] .mail{color:#9db2ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .mail{color:#9db2ff}}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+footer{background:var(--blue-d);color:#fff}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:28px}
+footer h3{font-size:16px;margin-bottom:8px}
+footer p,footer li{font-size:15px;opacity:.9;margin:0}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.base{border-top:1px solid rgba(255,255,255,.18);margin-top:32px;padding-top:18px;font-size:13.5px;opacity:.8}
+@media(max-width:600px){td.r{white-space:normal}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9.5em;text-align:start!important;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:9em;margin-inline-start:-9.5em;color:var(--mute);font-size:13px}}
+@media(max-width:900px){.hero .wrap,.about,.venue{grid-template-columns:minmax(0,1fr)}.days{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}.fig{max-width:520px;width:100%;margin:0 auto}}
+@media(max-width:760px){.links{display:none}.nav{justify-content:space-between}.menu-open .links{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:var(--blue-d);padding:8px 16px 16px}}
+.menu{display:none;background:none;border:1.5px solid rgba(255,255,255,.5);color:#fff;border-radius:8px;min-height:44px;padding:0 14px;font:inherit}
+@media(max-width:760px){.menu{display:block}.cta{display:none}}
+</style>
+</head>
+<body>
+<header id="top">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#home">
+      <span class="logo"><img src="assets/iitjammu-logo.png" alt="IIT Jammu"></span>
+      <span>IASBT 2027<small>IIT Jammu · 19–21 Feb 2027</small></span>
+    </a>
+    <div class="links" id="links">
+      <a href="#about">About</a><a href="#themes">Focus areas</a><a href="#programme">Programme</a><a href="#speakers">Speakers</a><a href="#dates">Important dates</a><a href="#registration">Registration</a><a href="#committee">Committee</a><a href="#venue">Venue</a><a href="#contact">Contact</a>
+    </div>
+    <a class="cta" href="#registration">Register</a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero band" id="home">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Hosted by the Indian Institute of Technology Jammu</p>
+      <h1><span>National Conference on</span>Interdisciplinary Approaches for Intelligent Sensing and Bioanalytical Technologies</h1>
+      <div class="when">
+        <div><b>19–21 February 2027</b>Three days · 19, 20 and 21 February</div>
+        <div><b>IIT Jammu</b>Jagti, Nagrota, Jammu &amp; Kashmir</div>
+      </div>
+      <div class="count" id="count" aria-live="polite" aria-label="Countdown to 19 February 2027">
+        <div><b id="cd-d">--</b><small>days</small></div><div><b id="cd-h">--</b><small>hours</small></div><div><b id="cd-m">--</b><small>minutes</small></div><div><b id="cd-s">--</b><small>seconds</small></div>
+      </div>
+      <div class="btns"><a class="btn solid" href="#registration">Register</a><a class="btn" href="#registration">Submit abstract</a><a class="btn" href="#venue">Venue &amp; travel</a></div>
+    </div>
+    <div class="fig"><img src="assets/hero.jpg" alt="Sensor microarray artwork from the conference brochure: a droplet resting on a chip of electrodes"></div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About the conference</h2>
+      <span class="callout">Call for abstracts: oral &amp; poster</span>
+      <p id="about-text"></p>
+      <p id="about-more"></p>
+      <div class="awards">
+        <h3>Awards</h3>
+        <ul id="awards-list"></ul>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt>Conference</dt><dd>National Conference on “Interdisciplinary Approaches for Intelligent Sensing and Bioanalytical Technologies”</dd></div>
+      <div><dt>Dates</dt><dd>19–21 February 2027 (three days)</dd></div>
+      <div><dt>Host institution</dt><dd>Indian Institute of Technology Jammu</dd></div>
+      <div><dt>General queries</dt><dd><a class="mail" href="mailto:meslab.iitjammu@gmail.com">meslab.iitjammu@gmail.com</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band alt" id="themes">
+  <div class="wrap">
+    <h2>Focus areas</h2>
+    <p class="lede">Contributions are invited in, but not limited to, the following areas.</p>
+    <div class="chips" id="themes-list"></div>
+  </div>
+</section>
+
+<section class="band" id="programme">
+  <div class="wrap">
+    <h2>Programme</h2>
+    <p class="lede">Three days at IIT Jammu. Session-wise details will appear under each day once finalised.</p>
+    <div class="days" id="days"></div>
+  </div>
+</section>
+
+<section class="band alt" id="speakers">
+  <div class="wrap"><h2>Speakers</h2><div id="speakers-list"></div></div>
+</section>
+
+<section class="band" id="dates">
+  <div class="wrap"><h2>Important dates</h2><div id="dates-list"></div></div>
+</section>
+
+<section class="band alt" id="registration">
+  <div class="wrap"><h2>Registration</h2><div id="reg"></div></div>
+</section>
+
+<section class="band" id="committee">
+  <div class="wrap">
+    <h2>Chief Patron, Convenor and Co-Convenors</h2>
+    <div id="patrons"></div>
+  </div>
+</section>
+
+<section class="band alt" id="advisory">
+  <div class="wrap">
+    <h2>Advisory committee</h2>
+    <div id="advisory-list"></div>
+  </div>
+</section>
+
+<section class="band" id="organising">
+  <div class="wrap">
+    <h2>Organising committee</h2>
+    <div id="committee-list"></div>
+  </div>
+</section>
+
+<section class="band alt" id="sponsors-sec">
+  <div class="wrap"><h2>Sponsors and partners</h2><div id="sponsors-list"></div></div>
+</section>
+
+<section class="band" id="venue">
+  <div class="wrap">
+    <h2>Venue</h2>
+    <p class="lede">The conference takes place on the IIT Jammu campus at Jagti, on NH-44.</p>
+    <div class="venue">
+      <div class="card">
+        <h3>Indian Institute of Technology Jammu</h3>
+        <address style="margin-top:10px">NH-44, PO Nagrota, Jagti<br>Jammu and Kashmir 181221<br>India</address>
+        <p style="margin-top:16px"><a class="mail" href="https://www.google.com/maps/search/?api=1&amp;query=Indian+Institute+of+Technology+Jammu+Jagti+Nagrota" target="_blank" rel="noopener">Open in Google Maps →</a></p>
+        <p id="travel" style="margin-top:12px"></p>
+      </div>
+      <div class="map">
+        <iframe title="Map showing IIT Jammu, Jagti, Nagrota" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Indian+Institute+of+Technology+Jammu,+Jagti,+Nagrota,+Jammu&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lede">Write to the organising committee at any of these addresses.</p>
+    <div class="contact">
+      <div class="card"><h3>Email</h3><p><a class="mail" href="mailto:meslab.iitjammu@gmail.com">meslab.iitjammu@gmail.com</a><br><a class="mail" href="mailto:srabani.roychowdhury@iitjammu.ac.in">srabani.roychowdhury@iitjammu.ac.in</a><br><a class="mail" href="mailto:iitjmu81365@iitjammu.ac.in">iitjmu81365@iitjammu.ac.in</a></p></div>
+      <div class="card"><h3>Dates</h3><p>19–21 February 2027<br>19, 20 and 21 February</p></div>
+      <div class="card"><h3>Venue</h3><p>Indian Institute of Technology Jammu<br>NH-44, PO Nagrota, Jagti, Jammu and Kashmir 181221, India</p></div>
+    </div>
+    <div id="contacts-extra" style="margin-top:16px"></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <h3>National Conference on “Interdisciplinary Approaches for Intelligent Sensing and Bioanalytical Technologies”</h3>
+      <p>19–21 February 2027 · Indian Institute of Technology Jammu</p>
+      <p style="margin-top:8px">NH-44, PO Nagrota, Jagti, Jammu and Kashmir 181221, India</p>
+    </div>
+    <div><h3>Explore</h3><ul><li><a href="#about">About</a></li><li><a href="#programme">Programme</a></li><li><a href="#dates">Important dates</a></li><li><a href="#registration">Registration</a></li><li><a href="#committee">Convenors</a></li><li><a href="#advisory">Advisory committee</a></li><li><a href="#organising">Organising committee</a></li><li><a href="#venue">Venue</a></li></ul></div>
+    <div><h3>Contact</h3><ul><li><a href="mailto:meslab.iitjammu@gmail.com">meslab.iitjammu@gmail.com</a></li><li><a href="mailto:srabani.roychowdhury@iitjammu.ac.in">srabani.roychowdhury@iitjammu.ac.in</a></li><li><a href="mailto:iitjmu81365@iitjammu.ac.in">iitjmu81365@iitjammu.ac.in</a></li><li><a href="#venue">Location map</a></li></ul></div>
+  </div>
+  <div class="wrap base">© 2027 IIT Jammu · National Conference on Intelligent Sensing and Bioanalytical Technologies</div>
+</footer>
+
+<script>
+{
+/* =====================================================================
+   EDITABLE CONTENT — update these values; the page layout stays the same.
+   Leave a list empty ([]) or a value blank ("") and that section shows
+   "To be announced" automatically.
+   ===================================================================== */
+const CONFIG = {
+  // Confirmed — countdown target (19 Feb 2027, 00:00 IST)
+  countdownTarget: "2027-02-19T00:00:00+05:30",
+
+  // About text (from the conference brochure)
+  about: "Rapid advancements in microfabrication, nanotechnology, advanced materials, artificial intelligence (AI) and biomedical engineering are transforming sensing, diagnostics and healthcare. The integration of intelligent sensors, microfluidics, wearable devices and data-driven technologies is enabling innovative solutions for real-time monitoring, personalised healthcare and point-of-care diagnostics.",
+  aboutMore: "This national conference aims to bring together researchers, academicians, industry professionals, healthcare experts and students to exchange knowledge, showcase innovations and explore interdisciplinary opportunities. Highlighting emerging trends in smart sensing, lab-on-a-chip technologies, AI-assisted diagnostics, flexible electronics and advanced biomaterials, the conference will foster collaboration and promote the translation of scientific advancements into practical, accessible and sustainable technologies.",
+
+  // Focus areas (not limited to)
+  themes: [
+    "Opto-electrochemical sensors and devices", "Material design and engineering", "Functional materials",
+    "Biosensors, lab-on-chip, organ-on-chip", "Bioanalytical chemistry and system development",
+    "Intelligent / AI-ML based sensing systems", "Wearable and flexible electronics", "Personalised devices",
+    "Biomedical engineering", "Digital health and precision medicine", "Forensic sensors and analytical systems",
+    "In vitro diagnostics", "Hand-held diagnostic devices", "3D printing and bio-fabrication",
+    "Applied nanotechnology in diagnostics"
+  ],
+
+  // Programme — add sessions as strings, e.g. "10:00 Inaugural session"
+  programme: {
+    "19 February 2027": [],
+    "20 February 2027": [],
+    "21 February 2027": []
+  },
+
+  // Speakers — e.g. {name:"", role:"", affiliation:"", photo:"assets/people/x.jpg"}
+  speakers: [],
+
+  // Important dates (from the brochure)
+  importantDates: [
+    ["Abstract submission", "1 December 2026 – 20 January 2027"],
+    ["Notification of acceptance", "30–31 January 2027"],
+    ["Registration opens", "1 January 2027"],
+    ["Registration closes", "10 February 2027"]
+  ],
+
+  // Registration — fees in INR: [category, internal (IIT Jammu), external]
+  registration: {
+    note: "",
+    fees: [
+      ["Students", "₹2,500", "₹3,500"],
+      ["Post-docs / scientists / faculty", "₹3,500", "₹4,500"],
+      ["Industry participants", "–", "₹7,000"]
+    ],
+    link: "https://docs.google.com/forms/d/1AtgB2DAJID37Hjssb6QV9zIzXnydtPkHwpr-IU5qOlU/viewform",
+    abstractLink: "https://docs.google.com/forms/d/1W6LwpSoz7aD2ftth1HKsF_O0TlR-WZDG-V8zuGkyyOQ/viewform"
+  },
+
+  // Chief Patron, Convenor, Co-Convenors (from the brochure)
+  patrons: [
+    {group:"Chief Patron", name:"Dr. Manoj Singh Gaur", affiliation:"Director, IIT Jammu", photo:"assets/people/manoj-singh-gaur.jpg"},
+    {group:"Convenor", name:"Dr. Ravi Kumar Arun", affiliation:"Associate Professor, IIT Jammu", photo:"assets/people/ravi-kumar-arun.jpg"},
+    {group:"Co-Convenor", name:"Dr. Vijay Kumar Pal", affiliation:"Assistant Professor, IIT Jammu", photo:"assets/people/vijay-kumar-pal.jpg"},
+    {group:"Co-Convenor", name:"Dr. Pawan Gupta", affiliation:"Oncologist, Max Healthcare Hospital", photo:""},
+    {group:"Co-Convenor", name:"Dr. Shivani Gandhi", affiliation:"Assistant Professor, AIIMS Jammu", photo:""}
+  ],
+
+  // Awards (shown in the About section)
+  awards: ["Best Oral Presentation Award", "Best Poster Presentation Award", "Technological Innovation Award"],
+
+  // Organising committee — add role/affiliation/photo whenever available
+  committee: [
+    {name:"Shefali Thakur"}, {name:"Srabani Roy Chowdhury"}, {name:"Sneh Sharma"},
+    {name:"Avinash Choudhary"}, {name:"Namitha Santhosh"}, {name:"Yashwardhan"},
+    {name:"Harsh"}, {name:"Harsh Rawat"}, {name:"Divyansh"}, {name:"Aryant Mishra"}
+  ],
+
+  // Advisory committee — e.g. {name:"", affiliation:""}
+  advisory: [
+    {name:"Dr. Ashutosh Yadav"}, {name:"Dr. Badri N Subudhi"}, {name:"Dr. Ambika Prasad Shah"},
+    {name:"Dr. Ashok Bera"}, {name:"Dr. Vinay Sharma"}, {name:"Dr. Vinit Jakhetiya"},
+    {name:"Dr. Biswanath Chakraborty"}, {name:"Dr. Siddharth Maheshwari"}, {name:"Dr. Sahil Kalra"},
+    {name:"Dr. Santhilal Subhash"}, {name:"Dr. Krishna Mohan Gupta"}
+  ],
+
+  // Sponsors / partners — names
+  sponsors: [],
+
+  // Extra contacts — e.g. {label:"Registration desk", name:"", email:"", phone:""}
+  contacts: [],
+
+  travel: ""
+};
+/* ===================================================================== */
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tba = what => `<div class="tba"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="none" stroke="currentColor" stroke-width="2"/><path d="M17 9v9l6 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><div><strong>To be announced.</strong> ${esc(what)} will be published here soon. For queries, write to <a class="mail" href="mailto:meslab.iitjammu@gmail.com">meslab.iitjammu@gmail.com</a>.</div></div>`;
+const initials = n => n.split(/\s+/).filter(w => !/^(dr|prof)\.?$/i.test(w)).map(w => w[0]).slice(0,2).join("").toUpperCase();
+const avatar = (p, big) => `<div class="av${big?" big":""}">${p.photo?`<img src="${esc(p.photo)}" alt="${esc(p.name)}">`:esc(initials(p.name||"?"))}</div>`;
+const people = list => `<div class="grid">${list.map(p => `<div class="card person">${avatar(p)}<div><h3>${esc(p.name)}</h3>${p.role?`<p style="margin:2px 0 0">${esc(p.role)}</p>`:""}${p.affiliation?`<p style="margin:0">${esc(p.affiliation)}</p>`:""}</div></div>`).join("")}</div>`;
+
+$("about-text").textContent = CONFIG.about;
+if (CONFIG.aboutMore) $("about-more").textContent = CONFIG.aboutMore; else $("about-more").remove();
+
+$("themes-list").innerHTML = CONFIG.themes.map(t => `<span>${esc(t)}</span>`).join("");
+
+$("days").innerHTML = Object.entries(CONFIG.programme).map(([date, items], i) => {
+  const [d, ...rest] = date.split(" ");
+  return `<div class="day"><div class="d">${esc(d)}</div><div>${esc(rest.join(" "))} · Day ${i+1}</div>${items.length ? `<ul>${items.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p style="color:var(--mute);margin:12px 0 0">Sessions to be announced.</p>`}</div>`;
+}).join("");
+
+$("speakers-list").innerHTML = CONFIG.speakers.length ? people(CONFIG.speakers) : tba("The list of speakers");
+$("patrons").innerHTML = `<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))">${CONFIG.patrons.map(p => `<div class="card"><p class="role">${esc(p.group)}</p><div class="person">${avatar(p, true)}<div><h3>${esc(p.name)}</h3><p style="margin:2px 0 0">${esc(p.affiliation||"")}</p></div></div></div>`).join("")}</div>`;
+$("committee-list").innerHTML = CONFIG.committee.length ? people(CONFIG.committee) : tba("Details of the organising committee");
+$("advisory-list").innerHTML = CONFIG.advisory.length ? `<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px">${CONFIG.advisory.map(p => `<div class="card person" style="padding:12px 16px">${avatar(p)}<div><h3 style="font-size:17px">${esc(p.name)}</h3>${p.affiliation?`<p style="margin:2px 0 0">${esc(p.affiliation)}</p>`:""}</div></div>`).join("")}</div>` : tba("The advisory committee");
+$("awards-list").innerHTML = CONFIG.awards.map(a => `<li><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z" fill="currentColor"/></svg>${esc(a)}</li>`).join("");
+if (!CONFIG.awards.length) document.querySelector(".awards").remove();
+
+$("dates-list").innerHTML = CONFIG.importantDates.length
+  ? `<table><thead><tr><th>Milestone</th><th style="text-align:right">Date</th></tr></thead><tbody>${CONFIG.importantDates.map(([a,b]) => `<tr><td>${esc(a)}</td><td class="r">${esc(b)}</td></tr>`).join("")}<tr><td><strong>Conference</strong></td><td class="r"><strong>19–21 February 2027</strong></td></tr></tbody></table>`
+  : `<table style="margin-bottom:16px"><tbody><tr><td><strong>Conference</strong></td><td class="r"><strong>19–21 February 2027</strong></td></tr></tbody></table>` + tba("Submission and registration deadlines");
+
+const R = CONFIG.registration;
+$("reg").innerHTML = (R.note ? `<p class="lede">${esc(R.note)}</p>` : "")
+  + (R.fees.length ? `<h3 class="sub" style="margin-top:0">Registration fees (INR)</h3><table class="stack" style="margin-bottom:28px"><thead><tr><th>Category</th><th style="text-align:right">Internal (IIT Jammu students / faculty)</th><th style="text-align:right">External (outside IIT Jammu)</th></tr></thead><tbody>${R.fees.map(([a,b,c]) => `<tr><td>${esc(a)}</td><td class="r">${esc(b)}</td><td class="r">${esc(c)}</td></tr>`).join("")}</tbody></table>` : "")
+  + ((R.abstractLink || R.link) ? `<div class="grid" style="margin-bottom:20px">`
+      + (R.abstractLink ? `<div class="card"><h3>Abstract submission</h3><p>Abstracts are invited for oral and poster presentations. Submission window: 1 December 2026 – 20 January 2027.</p><p style="margin-top:16px"><a class="btn solid" style="background:var(--blue);color:#fff;border-color:var(--blue)" href="${esc(R.abstractLink)}" target="_blank" rel="noopener">Submit abstract</a></p></div>` : "")
+      + (R.link ? `<div class="card"><h3>Conference registration</h3><p>Registration is open from 1 January to 10 February 2027 for the conference at IIT Jammu, 19–21 February 2027.</p><p style="margin-top:16px"><a class="btn solid" style="background:var(--coral);color:#fff;border-color:var(--coral)" href="${esc(R.link)}" target="_blank" rel="noopener">Register now</a></p></div>` : "")
+      + `</div>` : "")
+  + (!R.fees.length ? tba("Registration fee details") : "");
+
+if (CONFIG.sponsors.length) $("sponsors-list").innerHTML = `<div class="grid">${CONFIG.sponsors.map(s => `<div class="card"><h3>${esc(s)}</h3></div>`).join("")}</div>`;
+else $("sponsors-sec").remove();
+
+if (CONFIG.travel) $("travel").textContent = CONFIG.travel;
+$("contacts-extra").innerHTML = CONFIG.contacts.length ? `<div class="contact">${CONFIG.contacts.map(c => `<div class="card"><h3>${esc(c.label||"")}</h3><p>${esc(c.name||"")}${c.email?`<br><a class="mail" href="mailto:${esc(c.email)}">${esc(c.email)}</a>`:""}${c.phone?`<br>${esc(c.phone)}`:""}</p></div>`).join("")}</div>` : "";
+
+for (const c of document.querySelectorAll(".stack td")) { const i = c.cellIndex; c.dataset.l = c.closest("table").tHead.rows[0].cells[i].textContent; }
+
+/* countdown */
+const target = new Date(CONFIG.countdownTarget).getTime();
+const pad = n => String(n).padStart(2, "0");
+let timer;
+const tick = () => {
+  let ms = target - Date.now();
+  if (ms <= 0) {
+    const ended = Date.now() > new Date("2027-02-22T00:00:00+05:30").getTime();
+    $("count").innerHTML = `<div style="text-align:left"><b style="font-size:22px">${ended ? "Thank you for joining us" : "The conference is under way"}</b><small>19–21 February 2027 · IIT Jammu</small></div>`;
+    clearInterval(timer); return;
+  }
+  const s = Math.floor(ms/1000);
+  $("cd-d").textContent = Math.floor(s/86400);
+  $("cd-h").textContent = pad(Math.floor(s%86400/3600));
+  $("cd-m").textContent = pad(Math.floor(s%3600/60));
+  $("cd-s").textContent = pad(s%60);
+};
+timer = setInterval(tick, 1000); tick();
+
+/* mobile menu */
+const nav = document.querySelector(".nav"), menu = $("menu");
+menu.addEventListener("click", () => { const o = nav.classList.toggle("menu-open"); menu.setAttribute("aria-expanded", o); });
+$("links").addEventListener("click", e => { if (e.target.tagName === "A") { nav.classList.remove("menu-open"); menu.setAttribute("aria-expanded", false); } });
+}
+</script>
+</body>
+</html>
