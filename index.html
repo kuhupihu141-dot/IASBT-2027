@@ -687,7 +687,7 @@ $("reg").innerHTML = (R.note ? `<p class="lede">${esc(R.note)}</p>` : "")
   if (CONFIG.sponsorship && CONFIG.sponsorship.length) {
     $("spons-grid").innerHTML = CONFIG.sponsorship.map(t => `
       <article class="spons-card" style="--c1:${esc(t.color)};--c2:${esc(t.color2)}">
-        <header class="spons-head${t.dark ? " dark" : ""}"><span class="spons-ico">${svg(t.icon)}</span><h3>${esc(t.tier)}</h3></header>
+        <div class="spons-head${t.dark ? " dark" : ""}"><span class="spons-ico">${svg(t.icon)}</span><h3>${esc(t.tier)}</h3></div>
         <div class="spons-price">${t.price ? esc(t.price) + (t.priceNote ? ` <span>${esc(t.priceNote)}</span>` : "") : `<em>To be announced</em>`}</div>
         ${!t.perks.length ? "" : `<ul>${t.perks.map(([k, txt]) => `<li><span class="pk">${svg(k)}</span>${esc(txt)}</li>`).join("")}</ul>`}
       </article>`).join("");
